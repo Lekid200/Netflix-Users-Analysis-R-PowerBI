@@ -108,13 +108,14 @@ L'analyse des 25 000 utilisateurs révèle :
 
 Abonnement	Utilisateurs	Pourcentage
 
-Basic	8 356	33,42 %
+## Répartition des abonnements
 
-Premium	8 402	33,61 %
-
-Standard	8 242	32,97 %
-
-Total	25 000	100 %
+| Abonnement | Utilisateurs | Pourcentage |
+|---|---:|---:|
+| Basic | 8 356 | 33,42 % |
+| Premium | 8 402 | 33,61 % |
+| Standard | 8 242 | 32,97 % |
+| **Total** | **25 000** | **100 %** |
 
 
 
