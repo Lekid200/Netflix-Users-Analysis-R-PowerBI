@@ -74,4 +74,236 @@ Les opérations suivantes ont été réalisées avec R :
 7. Vérification des plages d'âge.
 8. Vérification des durées de visionnement négatives.
 9. Création des groupes d'âge.
-10. Exportation
+10. Exportation des données préparées vers Power BI.
+
+### Résultats des contrôles
+
+Les contrôles effectués n'ont révélé aucune valeur manquante,
+aucun doublon complet et aucun identifiant utilisateur répété.
+
+Les âges observés sont compris entre 13 et 80 ans.
+
+Les durées de visionnement sont comprises entre 0,12 et 999,99 heures.
+
+Aucune durée négative n'a été détectée.
+
+## Principaux résultats de l'analyse
+
+### 1. Répartition des abonnements
+
+L'analyse des 25 000 utilisateurs révèle :
+
+| Abonnement | Utilisateurs | Pourcentage |
+|---|---:|---:|
+| Basic | 8 356 | 33,42 % |
+| Premium | 8 402 | 33,61 % |
+| Standard | 8 242 | 32,97 % |
+| **Total** | **25 000** | **100 %** |
+
+**Observation :**
+
+Les trois types d'abonnement sont représentés de manière
+relativement équilibrée.
+
+L'abonnement Premium arrive légèrement en tête avec
+8 402 utilisateurs.
+
+### 2. Répartition géographique
+
+Le jeu de données couvre 10 pays.
+
+Les trois pays les plus représentés sont :
+
+| Pays | Utilisateurs |
+|---|---:|
+| Royaume-Uni | 2 592 |
+| Allemagne | 2 547 |
+| Inde | 2 505 |
+
+**Observation :**
+
+Les effectifs sont relativement proches entre les pays.
+
+Le Royaume-Uni possède le plus grand nombre d'utilisateurs
+dans le jeu de données.
+
+### 3. Profil démographique
+
+| Indicateur | Résultat |
+|---|---:|
+| Âge minimum | 13 ans |
+| Âge maximum | 80 ans |
+| Âge moyen | 46,48 ans |
+| Âge médian | 46 ans |
+
+#### Répartition par groupe d'âge
+
+| Groupe d'âge | Utilisateurs | Pourcentage |
+|---|---:|---:|
+| Moins de 18 ans | 1 813 | 7,25 % |
+| 18-29 ans | 4 480 | 17,92 % |
+| 30-44 ans | 5 447 | 21,79 % |
+| 45-59 ans | 5 566 | 22,26 % |
+| 60 ans et plus | 7 694 | 30,78 % |
+| **Total** | **25 000** | **100 %** |
+
+**Observation :**
+
+Les utilisateurs de 60 ans et plus représentent le groupe
+d'âge le plus important du jeu de données.
+
+Ils constituent environ 30,78 % des utilisateurs.
+
+### 4. Préférences de contenu
+
+Les utilisateurs sont répartis entre sept genres préférés.
+
+| Genre | Utilisateurs |
+|---|---:|
+| Horror | 3 654 |
+| Documentary | 3 636 |
+| Action | 3 589 |
+| Romance | 3 572 |
+| Comedy | 3 561 |
+| Drama | 3 533 |
+| Sci-Fi | 3 455 |
+
+**Observation :**
+
+Le genre Horror arrive en première position.
+
+Cependant, les différences entre les genres restent relativement
+faibles. Aucun genre ne domine fortement les préférences.
+
+### 5. Analyse du visionnement
+
+Le temps moyen de visionnement observé est de **500,47 heures**.
+
+#### Temps moyen par abonnement
+
+| Abonnement | Temps moyen |
+|---|---:|
+| Basic | 502,99 h |
+| Premium | 501,41 h |
+| Standard | 496,95 h |
+
+**Observation :**
+
+Les utilisateurs Basic présentent le temps moyen de visionnement
+le plus élevé.
+
+L'écart entre Basic et Standard est de 6,04 heures.
+
+Ces différences sont descriptives et ne démontrent pas
+une relation causale.
+
+#### Temps moyen par pays
+
+| Pays | Temps moyen |
+|---|---:|
+| Canada | 511,42 h |
+| Australie | 508,21 h |
+| France | 506,04 h |
+| Brésil | 503,95 h |
+| États-Unis | 501,36 h |
+| Mexique | 496,49 h |
+| Royaume-Uni | 496,07 h |
+| Japon | 494,82 h |
+| Allemagne | 494,57 h |
+| Inde | 492,24 h |
+
+**Observation :**
+
+Le Canada présente le temps moyen de visionnement le plus élevé.
+
+L'Inde présente le temps moyen le plus faible.
+
+Les résultats concernent uniquement les observations
+présentes dans ce jeu de données.
+
+## Tableau de bord Power BI
+
+Le rapport Power BI comprend trois pages interactives.
+
+### 1. Vue d'ensemble
+
+Cette page présente :
+
+- Le nombre total d'utilisateurs.
+- L'âge moyen.
+- Le temps moyen de visionnement.
+- Le nombre de pays représentés.
+- La répartition des abonnements.
+- La répartition des utilisateurs par pays.
+
+![Vue d'ensemble](07_Captures_PowerBI/01_Vue_Ensemble.png)
+
+### 2. Profil des utilisateurs
+
+Cette page présente :
+
+- La répartition des utilisateurs par groupe d'âge.
+- Les genres préférés.
+- Des filtres interactifs par pays et type d'abonnement.
+- Un indicateur dynamique du nombre d'utilisateurs sélectionnés.
+
+![Profil des utilisateurs](07_Captures_PowerBI/02_Profil_Utilisateurs.png)
+
+### 3. Analyse du visionnement
+
+Cette page présente :
+
+- Le temps moyen de visionnement par abonnement.
+- Le temps moyen de visionnement par pays.
+- Des filtres interactifs.
+- Un indicateur dynamique du temps moyen de visionnement.
+
+![Analyse du visionnement](07_Captures_PowerBI/03_Analyse_Visionnement.png)
+
+## Compétences démontrées
+
+Ce projet met en pratique les compétences suivantes :
+
+- Importation et exploration de données avec R.
+- Contrôle de qualité des données.
+- Manipulation de données avec dplyr.
+- Création de variables avec mutate() et case_when().
+- Agrégation avec group_by() et summarise().
+- Visualisation avec ggplot2.
+- Préparation des données pour Power BI.
+- Création de mesures DAX.
+- Conception de tableaux de bord interactifs.
+- Documentation et présentation des résultats.
+
+## Limites de l'analyse
+
+Cette analyse repose sur un jeu de données obtenu sur Kaggle.
+
+Les résultats ne doivent pas être considérés comme des statistiques
+officielles de Netflix.
+
+La représentativité du jeu de données n'a pas été établie.
+
+La période couverte par la variable Watch_Time_Hours
+reste à confirmer.
+
+Les comparaisons présentées sont descriptives et ne permettent
+pas d'établir des relations causales.
+
+## Auteur
+
+**Éric Koudjina**
+
+Portfolio GitHub : [Lekid200](https://github.com/Lekid200)
+
+Domaines d'intérêt :
+
+- Analyse de données
+- Nettoyage et transformation de données
+- R
+- SQL
+- Power BI
+- Power Query
+
+Ce projet s'inscrit dans une démarche d'apprentissage pratique
+et de développement d'un portfolio professionnel.
