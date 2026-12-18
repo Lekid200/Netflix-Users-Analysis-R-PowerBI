@@ -274,6 +274,39 @@ L'Inde présente le temps moyen le plus faible.
 Les résultats concernent uniquement les observations
 présentes dans ce jeu de données.
 
+## Visualisations réalisées avec R
+
+Dans le cadre de l'analyse exploratoire, quatre graphiques
+ont été créés avec R et la bibliothèque ggplot2.
+
+### 1. Répartition des abonnements
+
+Ce graphique présente le nombre d'utilisateurs selon
+les trois types d'abonnement Netflix.
+
+![Répartition des abonnements](04_Visualisations/Abonnements_Netflix.png)
+
+### 2. Répartition des utilisateurs par pays
+
+Ce graphique compare les effectifs des utilisateurs
+dans les dix pays du jeu de données.
+
+![Utilisateurs par pays](04_Visualisations/Utilisateurs_Par_Pays.png)
+
+### 3. Genres préférés
+
+Ce graphique présente les sept genres préférés
+des utilisateurs.
+
+![Genres préférés](04_Visualisations/Genres_Preferes_Netflix.png)
+
+### 4. Répartition par groupe d'âge
+
+Ce graphique présente les cinq groupes d'âge
+créés lors de la transformation des données avec R.
+
+![Groupes d'âge](04_Visualisations/Utilisateurs_Par_Groupe_Age.png)
+
 ## Tableau de bord Power BI
 
 Le rapport Power BI comprend trois pages interactives.
