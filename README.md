@@ -328,20 +328,6 @@ Ce projet met en pratique les compétences suivantes :
 - Conception de tableaux de bord interactifs.
 - Documentation et présentation des résultats.
 
-## Limites de l'analyse
-
-Cette analyse repose sur un jeu de données obtenu sur Kaggle.
-
-Les résultats ne doivent pas être considérés comme des statistiques
-officielles de Netflix.
-
-La représentativité du jeu de données n'a pas été établie.
-
-La période couverte par la variable Watch_Time_Hours
-reste à confirmer.
-
-Les comparaisons présentées sont descriptives et ne permettent
-pas d'établir des relations causales.
 
 ## Auteur
 
@@ -382,6 +368,7 @@ conformément à sa licence.
 
 ## Limites du jeu de données
 
+Cette analyse repose sur un jeu de données obtenu sur Kaggle.
 La documentation indique que Watch_Time_Hours représente
 les heures visionnées au cours du dernier mois.
 
