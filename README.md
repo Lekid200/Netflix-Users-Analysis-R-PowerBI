@@ -30,6 +30,59 @@ Les analyses portent sur :
 | DAX | Calcul des indicateurs de performance |
 | Power Query | Vérification des types et importation des données |
 
+## Exécution du projet avec R
+
+### Prérequis
+
+- R
+- RStudio
+- Packages dplyr et ggplot2
+
+### Installation des packages
+
+```r
+install.packages(c("dplyr", "ggplot2"))
+```
+
+### Ordre d'exécution
+
+Les scripts doivent être exécutés dans cet ordre :
+
+1. `01_Exploration_Netflix.R`
+2. `03_Transformation_Netflix.R`
+3. `05_Visualisation_Netflix.R`
+
+Depuis le dossier principal du projet :
+
+```r
+source("02_Scripts_R/01_Exploration_Netflix.R")
+
+source("02_Scripts_R/03_Transformation_Netflix.R")
+
+source("02_Scripts_R/05_Visualisation_Netflix.R")
+```
+
+Le premier script demande de sélectionner le fichier CSV original.
+
+Le deuxième prépare les données et crée la colonne Groupe_Age.
+
+Le troisième génère quatre graphiques dans le dossier
+`04_Visualisations`.
+
+### Résultat attendu
+
+- 25 000 lignes.
+- 9 colonnes après transformation.
+- Aucune valeur manquante.
+- Quatre graphiques PNG.
+
+### Remarque
+
+Le fichier CSV original n'est pas redistribué dans ce dépôt.
+
+Les utilisateurs doivent obtenir le dataset auprès de sa source
+Kaggle, conformément aux conditions de réutilisation applicables.
+
 ## Description du jeu de données
 
 Le jeu de données Netflix Users Database provient de Kaggle.
