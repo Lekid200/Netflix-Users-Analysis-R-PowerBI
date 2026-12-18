@@ -360,3 +360,36 @@ Domaines d'intérêt :
 
 Ce projet s'inscrit dans une démarche d'apprentissage pratique
 et de développement d'un portfolio professionnel.
+
+## Source et licence des données
+
+Le jeu de données utilisé est :
+
+**Netflix Users Database**
+
+Auteur : smayanj
+
+Source :
+https://www.kaggle.com/datasets/smayanj/netflix-users-database
+
+Licence : CC0 (domaine public).
+
+Les données sont synthétiques et ne représentent pas
+de véritables utilisateurs Netflix.
+
+Le dataset peut être utilisé, modifié et redistribué
+conformément à sa licence.
+
+## Limites du jeu de données
+
+La documentation indique que Watch_Time_Hours représente
+les heures visionnées au cours du dernier mois.
+
+Cependant, certaines valeurs dépassent le nombre d'heures
+physiquement possibles dans un mois.
+
+Les analyses de visionnement doivent donc être considérées
+comme des exercices statistiques sur des données synthétiques,
+et non comme une représentation réelle des comportements Netflix.
+
+Les résultats ne sont pas des statistiques officielles de Netflix.
